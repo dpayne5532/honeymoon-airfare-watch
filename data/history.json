@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-11-28T23:47:25Z",
+  "updatedAt": "2026-11-29T17:00:15Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -1867,6 +1867,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-11-29T17:00:15Z",
+      "price": 3120,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2640
+        },
+        {
+          "name": "Economy",
+          "price": 3120
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3570
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4344
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 4794
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1863,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2002,19 +2037,19 @@
       "price": 1952,
       "stops": 1,
       "airlines": [
-        "American"
+        "Delta"
       ],
       "flights": [
-        "AA 516",
-        "AA 718"
+        "DL 532",
+        "DL 230"
       ],
-      "departure": "2027-04-19 08:40",
-      "arrival": "2027-04-20 07:05",
-      "durationMinutes": 865,
+      "departure": "2027-04-19 12:20",
+      "arrival": "2027-04-20 10:10",
+      "durationMinutes": 830,
       "layovers": [
         {
-          "airport": "PHL",
-          "minutes": 145,
+          "airport": "JFK",
+          "minutes": 68,
           "overnight": false
         }
       ]
@@ -2023,19 +2058,19 @@
       "price": 1952,
       "stops": 1,
       "airlines": [
-        "Delta"
+        "American"
       ],
       "flights": [
-        "DL 706",
-        "DL 66"
+        "AA 2276",
+        "AA 110"
       ],
-      "departure": "2027-04-19 13:35",
-      "arrival": "2027-04-20 10:50",
-      "durationMinutes": 795,
+      "departure": "2027-04-19 12:24",
+      "arrival": "2027-04-20 10:20",
+      "durationMinutes": 836,
       "layovers": [
         {
-          "airport": "ATL",
-          "minutes": 42,
+          "airport": "ORD",
+          "minutes": 130,
           "overnight": false
         }
       ]

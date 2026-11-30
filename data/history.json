@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-11-29T17:00:15Z",
+  "updatedAt": "2026-11-30T11:55:43Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -1902,6 +1902,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-11-30T11:55:43Z",
+      "price": 3122,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2642
+        },
+        {
+          "name": "Economy",
+          "price": 3122
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3572
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4346
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 4796
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1863,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -1992,27 +2027,6 @@
       ]
     },
     {
-      "price": 1935,
-      "stops": 1,
-      "airlines": [
-        "Lufthansa"
-      ],
-      "flights": [
-        "LH 481",
-        "LH 1868"
-      ],
-      "departure": "2027-04-19 16:00",
-      "arrival": "2027-04-20 15:05",
-      "durationMinutes": 905,
-      "layovers": [
-        {
-          "airport": "MUC",
-          "minutes": 235,
-          "overnight": false
-        }
-      ]
-    },
-    {
       "price": 1942,
       "stops": 1,
       "airlines": [
@@ -2029,27 +2043,6 @@
         {
           "airport": "LHR",
           "minutes": 105,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 1952,
-      "stops": 1,
-      "airlines": [
-        "Delta"
-      ],
-      "flights": [
-        "DL 532",
-        "DL 230"
-      ],
-      "departure": "2027-04-19 12:20",
-      "arrival": "2027-04-20 10:10",
-      "durationMinutes": 830,
-      "layovers": [
-        {
-          "airport": "JFK",
-          "minutes": 68,
           "overnight": false
         }
       ]
@@ -2076,7 +2069,7 @@
       ]
     },
     {
-      "price": 1965,
+      "price": 1954,
       "stops": 1,
       "airlines": [
         "Lufthansa"

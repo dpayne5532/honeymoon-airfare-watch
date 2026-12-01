@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-11-30T11:55:43Z",
+  "updatedAt": "2026-12-01T02:44:15Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -1937,6 +1937,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-01T02:44:15Z",
+      "price": 3122,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2642
+        },
+        {
+          "name": "Economy",
+          "price": 3122
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3572
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4346
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 4796
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1863,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2027,6 +2062,48 @@
       ]
     },
     {
+      "price": 1935,
+      "stops": 1,
+      "airlines": [
+        "Lufthansa"
+      ],
+      "flights": [
+        "LH 481",
+        "LH 1868"
+      ],
+      "departure": "2027-04-19 16:00",
+      "arrival": "2027-04-20 15:05",
+      "durationMinutes": 905,
+      "layovers": [
+        {
+          "airport": "MUC",
+          "minutes": 235,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1938,
+      "stops": 1,
+      "airlines": [
+        "United"
+      ],
+      "flights": [
+        "UA 2381",
+        "UA 40"
+      ],
+      "departure": "2027-04-19 09:35",
+      "arrival": "2027-04-20 07:35",
+      "durationMinutes": 840,
+      "layovers": [
+        {
+          "airport": "EWR",
+          "minutes": 104,
+          "overnight": false
+        }
+      ]
+    },
+    {
       "price": 1942,
       "stops": 1,
       "airlines": [
@@ -2069,7 +2146,7 @@
       ]
     },
     {
-      "price": 1954,
+      "price": 1965,
       "stops": 1,
       "airlines": [
         "Lufthansa"

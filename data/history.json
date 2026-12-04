@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-04T11:07:12Z",
+  "updatedAt": "2026-12-04T21:01:49Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2077,13 +2077,49 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-04T21:01:49Z",
+      "price": 3489,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3009
+        },
+        {
+          "name": "Economy",
+          "price": 3489
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3939
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4713
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5163
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8629
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1863,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
-  "lastError": {
-    "timestamp": "2026-12-04T11:07:12Z",
-    "message": "SerpApi: Google Flights hasn't returned any results for this query."
-  },
+  "lastError": null,
   "alternatives": [
     {
       "price": 1863,
@@ -2215,6 +2251,27 @@
       "price": 1951,
       "stops": 1,
       "airlines": [
+        "American"
+      ],
+      "flights": [
+        "AA 516",
+        "AA 718"
+      ],
+      "departure": "2027-04-19 08:40",
+      "arrival": "2027-04-20 07:05",
+      "durationMinutes": 865,
+      "layovers": [
+        {
+          "airport": "PHL",
+          "minutes": 145,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1951,
+      "stops": 1,
+      "airlines": [
         "Delta"
       ],
       "flights": [
@@ -2249,27 +2306,6 @@
         {
           "airport": "ORD",
           "minutes": 130,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 1951,
-      "stops": 1,
-      "airlines": [
-        "Delta"
-      ],
-      "flights": [
-        "DL 706",
-        "DL 66"
-      ],
-      "departure": "2027-04-19 13:35",
-      "arrival": "2027-04-20 10:50",
-      "durationMinutes": 795,
-      "layovers": [
-        {
-          "airport": "ATL",
-          "minutes": 42,
           "overnight": false
         }
       ]

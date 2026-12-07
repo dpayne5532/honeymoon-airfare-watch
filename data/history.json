@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-06T13:45:40Z",
+  "updatedAt": "2026-12-07T03:38:47Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2194,13 +2194,49 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-07T03:38:47Z",
+      "price": 3487,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3007
+        },
+        {
+          "name": "Economy",
+          "price": 3487
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3937
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4711
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5161
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8435
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
-  "lastError": {
-    "timestamp": "2026-12-06T13:45:40Z",
-    "message": "SerpApi: Google Flights hasn't returned any results for this query."
-  },
+  "lastError": null,
   "alternatives": [
     {
       "price": 1862,
@@ -2240,27 +2276,6 @@
         {
           "airport": "SEA",
           "minutes": 183,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2671,
-      "stops": 1,
-      "airlines": [
-        "Air Canada"
-      ],
-      "flights": [
-        "AC 1074",
-        "AC 892"
-      ],
-      "departure": "2027-04-19 11:25",
-      "arrival": "2027-04-20 09:15",
-      "durationMinutes": 830,
-      "layovers": [
-        {
-          "airport": "YUL",
-          "minutes": 138,
           "overnight": false
         }
       ]

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-08T05:13:26Z",
+  "updatedAt": "2026-12-08T18:51:28Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2311,6 +2311,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-08T18:51:28Z",
+      "price": 3515,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3035
+        },
+        {
+          "name": "Economy",
+          "price": 3515
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3965
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4739
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5189
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8635
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2467,25 +2506,25 @@
       "price": 2701,
       "stops": 1,
       "airlines": [
-        "Delta"
+        "American"
       ],
       "flights": [
-        "DL 1025",
-        "DL 298"
+        "AA 2276",
+        "AA 110"
       ],
-      "departure": "2027-04-19 16:00",
-      "arrival": "2027-04-20 12:40",
-      "durationMinutes": 760,
+      "departure": "2027-04-19 12:24",
+      "arrival": "2027-04-20 10:20",
+      "durationMinutes": 836,
       "layovers": [
         {
-          "airport": "MSP",
-          "minutes": 79,
+          "airport": "ORD",
+          "minutes": 130,
           "overnight": false
         }
       ]
     },
     {
-      "price": 2701,
+      "price": 2712,
       "stops": 1,
       "airlines": [
         "Lufthansa"
@@ -2506,7 +2545,7 @@
       ]
     },
     {
-      "price": 2130,
+      "price": 2232,
       "stops": 2,
       "airlines": [
         "Alaska",

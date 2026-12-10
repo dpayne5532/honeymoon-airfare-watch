@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-09T21:25:46Z",
+  "updatedAt": "2026-12-10T10:32:13Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2428,6 +2428,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-10T10:32:13Z",
+      "price": 3494,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3014
+        },
+        {
+          "name": "Economy",
+          "price": 3494
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3944
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4718
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5168
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8634
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2450,6 +2489,27 @@
         {
           "airport": "IST",
           "minutes": 230,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2488,
+      "stops": 1,
+      "airlines": [
+        "Icelandair"
+      ],
+      "flights": [
+        "FI 670",
+        "FI 930"
+      ],
+      "departure": "2027-04-19 16:40",
+      "arrival": "2027-04-20 14:35",
+      "durationMinutes": 835,
+      "layovers": [
+        {
+          "airport": "KEF",
+          "minutes": 110,
           "overnight": false
         }
       ]
@@ -2539,6 +2599,27 @@
       ]
     },
     {
+      "price": 2717,
+      "stops": 1,
+      "airlines": [
+        "United"
+      ],
+      "flights": [
+        "UA 2381",
+        "UA 40"
+      ],
+      "departure": "2027-04-19 09:35",
+      "arrival": "2027-04-20 07:35",
+      "durationMinutes": 840,
+      "layovers": [
+        {
+          "airport": "EWR",
+          "minutes": 104,
+          "overnight": false
+        }
+      ]
+    },
+    {
       "price": 2731,
       "stops": 1,
       "airlines": [
@@ -2560,29 +2641,7 @@
       ]
     },
     {
-      "price": 3391,
-      "stops": 1,
-      "airlines": [
-        "United",
-        "Lufthansa City Airlines"
-      ],
-      "flights": [
-        "UA 760",
-        "VL 1870"
-      ],
-      "departure": "2027-04-19 20:30",
-      "arrival": "2027-04-20 18:15",
-      "durationMinutes": 825,
-      "layovers": [
-        {
-          "airport": "MUC",
-          "minutes": 145,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2230,
+      "price": 2232,
       "stops": 2,
       "airlines": [
         "Alaska",

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-11T05:59:54Z",
+  "updatedAt": "2026-12-11T23:46:52Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2506,6 +2506,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-11T23:46:52Z",
+      "price": 3494,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3014
+        },
+        {
+          "name": "Economy",
+          "price": 3494
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3944
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4718
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5168
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8634
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2533,70 +2572,28 @@
       ]
     },
     {
-      "price": 2488,
-      "stops": 1,
-      "airlines": [
-        "Icelandair"
-      ],
-      "flights": [
-        "FI 670",
-        "FI 930"
-      ],
-      "departure": "2027-04-19 16:40",
-      "arrival": "2027-04-20 14:35",
-      "durationMinutes": 835,
-      "layovers": [
-        {
-          "airport": "KEF",
-          "minutes": 110,
-          "overnight": false
-        }
-      ]
-    },
-    {
       "price": 2495,
       "stops": 1,
       "airlines": [
         "Alaska"
       ],
       "flights": [
-        "AS 360",
+        "AS 682",
         "AS 180"
       ],
-      "departure": "2027-04-19 10:00",
+      "departure": "2027-04-19 12:00",
       "arrival": "2027-04-20 13:15",
-      "durationMinutes": 1155,
+      "durationMinutes": 1035,
       "layovers": [
         {
           "airport": "SEA",
-          "minutes": 303,
+          "minutes": 183,
           "overnight": false
         }
       ]
     },
     {
-      "price": 2690,
-      "stops": 1,
-      "airlines": [
-        "British Airways"
-      ],
-      "flights": [
-        "BA 218",
-        "BA 556"
-      ],
-      "departure": "2027-04-19 18:40",
-      "arrival": "2027-04-20 16:00",
-      "durationMinutes": 800,
-      "layovers": [
-        {
-          "airport": "LHR",
-          "minutes": 105,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2701,
+      "price": 2703,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -2617,7 +2614,7 @@
       ]
     },
     {
-      "price": 2704,
+      "price": 2706,
       "stops": 1,
       "airlines": [
         "United"
@@ -2638,7 +2635,7 @@
       ]
     },
     {
-      "price": 2711,
+      "price": 2713,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -2659,7 +2656,28 @@
       ]
     },
     {
-      "price": 2731,
+      "price": 2721,
+      "stops": 1,
+      "airlines": [
+        "British Airways"
+      ],
+      "flights": [
+        "BA 218",
+        "BA 556"
+      ],
+      "departure": "2027-04-19 18:40",
+      "arrival": "2027-04-20 16:00",
+      "durationMinutes": 800,
+      "layovers": [
+        {
+          "airport": "LHR",
+          "minutes": 105,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2743,
       "stops": 1,
       "airlines": [
         "Lufthansa"

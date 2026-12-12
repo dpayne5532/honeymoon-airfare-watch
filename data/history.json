@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-11T23:46:52Z",
+  "updatedAt": "2026-12-12T14:56:29Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2545,6 +2545,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-12T14:56:29Z",
+      "price": 3493,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3013
+        },
+        {
+          "name": "Economy",
+          "price": 3493
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3943
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4717
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5167
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8631
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2593,22 +2632,22 @@
       ]
     },
     {
-      "price": 2703,
+      "price": 2560,
       "stops": 1,
       "airlines": [
-        "Air Canada"
+        "Icelandair"
       ],
       "flights": [
-        "AC 1074",
-        "AC 892"
+        "FI 670",
+        "FI 930"
       ],
-      "departure": "2027-04-19 11:25",
-      "arrival": "2027-04-20 09:15",
-      "durationMinutes": 830,
+      "departure": "2027-04-19 16:40",
+      "arrival": "2027-04-20 14:35",
+      "durationMinutes": 835,
       "layovers": [
         {
-          "airport": "YUL",
-          "minutes": 138,
+          "airport": "KEF",
+          "minutes": 110,
           "overnight": false
         }
       ]
@@ -2698,7 +2737,7 @@
       ]
     },
     {
-      "price": 2268,
+      "price": 2266,
       "stops": 2,
       "airlines": [
         "Alaska",

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-13T23:55:55Z",
+  "updatedAt": "2026-12-14T14:34:56Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2662,6 +2662,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-14T14:34:56Z",
+      "price": 3495,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3015
+        },
+        {
+          "name": "Economy",
+          "price": 3495
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3945
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4719
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5169
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8627
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2794,7 +2833,7 @@
       ]
     },
     {
-      "price": 2743,
+      "price": 2731,
       "stops": 1,
       "airlines": [
         "Lufthansa"

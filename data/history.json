@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-14T14:34:56Z",
+  "updatedAt": "2026-12-15T12:51:50Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2701,6 +2701,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-15T12:51:50Z",
+      "price": 3497,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3017
+        },
+        {
+          "name": "Economy",
+          "price": 3497
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3947
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4721
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5171
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8631
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2723,27 +2762,6 @@
         {
           "airport": "IST",
           "minutes": 230,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2495,
-      "stops": 1,
-      "airlines": [
-        "Alaska"
-      ],
-      "flights": [
-        "AS 682",
-        "AS 180"
-      ],
-      "departure": "2027-04-19 12:00",
-      "arrival": "2027-04-20 13:15",
-      "durationMinutes": 1035,
-      "layovers": [
-        {
-          "airport": "SEA",
-          "minutes": 183,
           "overnight": false
         }
       ]
@@ -2807,6 +2825,27 @@
         {
           "airport": "YYZ",
           "minutes": 73,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2717,
+      "stops": 1,
+      "airlines": [
+        "United"
+      ],
+      "flights": [
+        "UA 2381",
+        "UA 40"
+      ],
+      "departure": "2027-04-19 09:35",
+      "arrival": "2027-04-20 07:35",
+      "durationMinutes": 840,
+      "layovers": [
+        {
+          "airport": "EWR",
+          "minutes": 104,
           "overnight": false
         }
       ]
@@ -2882,7 +2921,7 @@
       ]
     },
     {
-      "price": 2264,
+      "price": 2262,
       "stops": 2,
       "airlines": [
         "Alaska",

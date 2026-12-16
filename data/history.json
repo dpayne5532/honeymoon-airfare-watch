@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-15T12:51:50Z",
+  "updatedAt": "2026-12-16T07:03:29Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2740,13 +2740,136 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-16T07:03:29Z",
+      "price": 3729,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3249
+        },
+        {
+          "name": "Economy",
+          "price": 3729
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 4179
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4953
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5403
+        },
+        {
+          "name": "Premium Economy",
+          "price": 9031
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1700,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
   "lastError": null,
   "alternatives": [
     {
-      "price": 1862,
+      "price": 1700,
+      "stops": 1,
+      "airlines": [
+        "Delta"
+      ],
+      "flights": [
+        "DL 532",
+        "DL 230"
+      ],
+      "departure": "2027-04-19 12:20",
+      "arrival": "2027-04-20 10:10",
+      "durationMinutes": 830,
+      "layovers": [
+        {
+          "airport": "JFK",
+          "minutes": 68,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1700,
+      "stops": 1,
+      "airlines": [
+        "Delta"
+      ],
+      "flights": [
+        "DL 706",
+        "DL 66"
+      ],
+      "departure": "2027-04-19 13:35",
+      "arrival": "2027-04-20 10:50",
+      "durationMinutes": 795,
+      "layovers": [
+        {
+          "airport": "ATL",
+          "minutes": 42,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1700,
+      "stops": 1,
+      "airlines": [
+        "Delta"
+      ],
+      "flights": [
+        "DL 1025",
+        "DL 298"
+      ],
+      "departure": "2027-04-19 16:00",
+      "arrival": "2027-04-20 12:40",
+      "durationMinutes": 760,
+      "layovers": [
+        {
+          "airport": "MSP",
+          "minutes": 79,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1700,
+      "stops": 1,
+      "airlines": [
+        "Delta"
+      ],
+      "flights": [
+        "DL 431",
+        "DL 214"
+      ],
+      "departure": "2027-04-19 07:05",
+      "arrival": "2027-04-20 07:35",
+      "durationMinutes": 990,
+      "layovers": [
+        {
+          "airport": "ATL",
+          "minutes": 240,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 1861,
       "stops": 1,
       "airlines": [
         "Turkish Airlines"
@@ -2762,27 +2885,6 @@
         {
           "airport": "IST",
           "minutes": 230,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2703,
-      "stops": 1,
-      "airlines": [
-        "Air Canada"
-      ],
-      "flights": [
-        "AC 1074",
-        "AC 892"
-      ],
-      "departure": "2027-04-19 11:25",
-      "arrival": "2027-04-20 09:15",
-      "durationMinutes": 830,
-      "layovers": [
-        {
-          "airport": "YUL",
-          "minutes": 138,
           "overnight": false
         }
       ]
@@ -2809,49 +2911,7 @@
       ]
     },
     {
-      "price": 2712,
-      "stops": 1,
-      "airlines": [
-        "Air Canada"
-      ],
-      "flights": [
-        "AC 1038",
-        "AC 890"
-      ],
-      "departure": "2027-04-19 13:30",
-      "arrival": "2027-04-20 10:20",
-      "durationMinutes": 770,
-      "layovers": [
-        {
-          "airport": "YYZ",
-          "minutes": 73,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2717,
-      "stops": 1,
-      "airlines": [
-        "United"
-      ],
-      "flights": [
-        "UA 2381",
-        "UA 40"
-      ],
-      "departure": "2027-04-19 09:35",
-      "arrival": "2027-04-20 07:35",
-      "durationMinutes": 840,
-      "layovers": [
-        {
-          "airport": "EWR",
-          "minutes": 104,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2720,
+      "price": 2719,
       "stops": 1,
       "airlines": [
         "British Airways"
@@ -2872,79 +2932,23 @@
       ]
     },
     {
-      "price": 2731,
+      "price": 3312,
       "stops": 1,
       "airlines": [
-        "Lufthansa"
+        "Lufthansa",
+        "ITA"
       ],
       "flights": [
-        "LH 447",
-        "LH 234"
+        "LH 481",
+        "AZ 437"
       ],
-      "departure": "2027-04-19 17:40",
-      "arrival": "2027-04-20 14:10",
-      "durationMinutes": 750,
+      "departure": "2027-04-19 16:00",
+      "arrival": "2027-04-20 12:35",
+      "durationMinutes": 755,
       "layovers": [
         {
-          "airport": "FRA",
-          "minutes": 65,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2257,
-      "stops": 2,
-      "airlines": [
-        "JetBlue",
-        "Tap Air Portugal"
-      ],
-      "flights": [
-        "B6 394",
-        "TP 216",
-        "TP 834"
-      ],
-      "departure": "2027-04-19 14:39",
-      "arrival": "2027-04-20 16:45",
-      "durationMinutes": 1086,
-      "layovers": [
-        {
-          "airport": "BOS",
-          "minutes": 100,
-          "overnight": false
-        },
-        {
-          "airport": "LIS",
-          "minutes": 175,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2262,
-      "stops": 2,
-      "airlines": [
-        "Alaska",
-        "Condor",
-        "Lufthansa"
-      ],
-      "flights": [
-        "AS 360",
-        "DE 2033",
-        "LH 236"
-      ],
-      "departure": "2027-04-19 10:00",
-      "arrival": "2027-04-20 17:50",
-      "durationMinutes": 1430,
-      "layovers": [
-        {
-          "airport": "SEA",
-          "minutes": 338,
-          "overnight": false
-        },
-        {
-          "airport": "FRA",
-          "minutes": 190,
+          "airport": "MUC",
+          "minutes": 80,
           "overnight": false
         }
       ]

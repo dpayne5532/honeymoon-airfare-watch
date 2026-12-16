@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-16T07:03:29Z",
+  "updatedAt": "2026-12-16T19:00:34Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2743,6 +2743,45 @@
     },
     {
       "timestamp": "2026-12-16T07:03:29Z",
+      "price": 3729,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3249
+        },
+        {
+          "name": "Economy",
+          "price": 3729
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 4179
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4953
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5403
+        },
+        {
+          "name": "Premium Economy",
+          "price": 9031
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1700,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-16T19:00:34Z",
       "price": 3729,
       "fareName": "Economy",
       "fares": [

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-18T08:30:28Z",
+  "updatedAt": "2026-12-18T22:13:34Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -2931,6 +2931,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-18T22:13:34Z",
+      "price": 3410,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2930
+        },
+        {
+          "name": "Economy",
+          "price": 3410
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3810
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4634
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5034
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1860,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -2979,6 +3014,27 @@
       ]
     },
     {
+      "price": 2931,
+      "stops": 1,
+      "airlines": [
+        "Air Canada"
+      ],
+      "flights": [
+        "AC 1074",
+        "AC 892"
+      ],
+      "departure": "2027-04-19 11:25",
+      "arrival": "2027-04-20 09:15",
+      "durationMinutes": 830,
+      "layovers": [
+        {
+          "airport": "YUL",
+          "minutes": 138,
+          "overnight": false
+        }
+      ]
+    },
+    {
       "price": 2934,
       "stops": 1,
       "airlines": [
@@ -3009,13 +3065,13 @@
         "UA 2381",
         "UA 40"
       ],
-      "departure": "2027-04-19 09:35",
+      "departure": "2027-04-19 09:40",
       "arrival": "2027-04-20 07:35",
-      "durationMinutes": 840,
+      "durationMinutes": 835,
       "layovers": [
         {
           "airport": "EWR",
-          "minutes": 104,
+          "minutes": 96,
           "overnight": false
         }
       ]
@@ -3037,48 +3093,6 @@
         {
           "airport": "YYZ",
           "minutes": 73,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2948,
-      "stops": 1,
-      "airlines": [
-        "British Airways"
-      ],
-      "flights": [
-        "BA 218",
-        "BA 556"
-      ],
-      "departure": "2027-04-19 18:40",
-      "arrival": "2027-04-20 16:00",
-      "durationMinutes": 800,
-      "layovers": [
-        {
-          "airport": "LHR",
-          "minutes": 105,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2959,
-      "stops": 1,
-      "airlines": [
-        "Delta"
-      ],
-      "flights": [
-        "DL 1025",
-        "DL 298"
-      ],
-      "departure": "2027-04-19 16:00",
-      "arrival": "2027-04-20 12:40",
-      "durationMinutes": 760,
-      "layovers": [
-        {
-          "airport": "MSP",
-          "minutes": 79,
           "overnight": false
         }
       ]
@@ -3106,7 +3120,7 @@
       ]
     },
     {
-      "price": 2252,
+      "price": 2254,
       "stops": 2,
       "airlines": [
         "Alaska",

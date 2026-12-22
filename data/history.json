@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-22T06:52:40Z",
+  "updatedAt": "2026-12-22T21:35:43Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3196,6 +3196,45 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-22T21:35:43Z",
+      "price": 3714,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3234
+        },
+        {
+          "name": "Economy",
+          "price": 3714
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 4164
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4938
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5388
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8846
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1859,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -3223,7 +3262,7 @@
       ]
     },
     {
-      "price": 2510,
+      "price": 2509,
       "stops": 1,
       "airlines": [
         "Alaska"
@@ -3350,7 +3389,7 @@
       ]
     },
     {
-      "price": 2252,
+      "price": 2186,
       "stops": 2,
       "airlines": [
         "Alaska",

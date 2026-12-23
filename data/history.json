@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-22T21:35:43Z",
+  "updatedAt": "2026-12-23T11:40:35Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3235,13 +3235,52 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-23T11:40:35Z",
+      "price": 3712,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 3232
+        },
+        {
+          "name": "Economy",
+          "price": 3712
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 4162
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4936
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5386
+        },
+        {
+          "name": "Premium Economy",
+          "price": 8848
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1860,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
   "lastError": null,
   "alternatives": [
     {
-      "price": 1859,
+      "price": 1860,
       "stops": 1,
       "airlines": [
         "Turkish Airlines"
@@ -3262,7 +3301,7 @@
       ]
     },
     {
-      "price": 2509,
+      "price": 2510,
       "stops": 1,
       "airlines": [
         "Alaska"
@@ -3367,23 +3406,44 @@
       ]
     },
     {
-      "price": 3420,
+      "price": 2959,
+      "stops": 1,
+      "airlines": [
+        "Delta"
+      ],
+      "flights": [
+        "DL 2849",
+        "DL 298"
+      ],
+      "departure": "2027-04-19 11:04",
+      "arrival": "2027-04-20 07:50",
+      "durationMinutes": 766,
+      "layovers": [
+        {
+          "airport": "MSP",
+          "minutes": 78,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2972,
       "stops": 1,
       "airlines": [
         "United",
-        "Lufthansa City Airlines"
+        "Lufthansa"
       ],
       "flights": [
-        "UA 760",
-        "VL 1870"
+        "UA 182",
+        "LH 232"
       ],
-      "departure": "2027-04-19 20:30",
-      "arrival": "2027-04-20 18:15",
-      "durationMinutes": 825,
+      "departure": "2027-04-19 15:45",
+      "arrival": "2027-04-20 12:30",
+      "durationMinutes": 765,
       "layovers": [
         {
-          "airport": "MUC",
-          "minutes": 145,
+          "airport": "FRA",
+          "minutes": 80,
           "overnight": false
         }
       ]

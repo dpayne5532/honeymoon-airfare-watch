@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-25T06:34:13Z",
+  "updatedAt": "2026-12-25T21:24:01Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3391,6 +3391,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-25T21:24:01Z",
+      "price": 3410,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2930
+        },
+        {
+          "name": "Economy",
+          "price": 3410
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3810
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4634
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5034
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1860,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -3481,28 +3516,7 @@
       ]
     },
     {
-      "price": 2940,
-      "stops": 1,
-      "airlines": [
-        "Air Canada"
-      ],
-      "flights": [
-        "AC 1038",
-        "AC 890"
-      ],
-      "departure": "2027-04-19 13:30",
-      "arrival": "2027-04-20 10:20",
-      "durationMinutes": 770,
-      "layovers": [
-        {
-          "airport": "YYZ",
-          "minutes": 73,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2945,
+      "price": 2939,
       "stops": 1,
       "airlines": [
         "United"
@@ -3518,6 +3532,27 @@
         {
           "airport": "EWR",
           "minutes": 96,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2940,
+      "stops": 1,
+      "airlines": [
+        "Air Canada"
+      ],
+      "flights": [
+        "AC 1038",
+        "AC 890"
+      ],
+      "departure": "2027-04-19 13:30",
+      "arrival": "2027-04-20 10:25",
+      "durationMinutes": 775,
+      "layovers": [
+        {
+          "airport": "YYZ",
+          "minutes": 78,
           "overnight": false
         }
       ]

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-30T23:42:30Z",
+  "updatedAt": "2026-12-31T09:38:15Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3706,6 +3706,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2026-12-31T09:38:15Z",
+      "price": 3410,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2930
+        },
+        {
+          "name": "Economy",
+          "price": 3410
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3810
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4634
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5034
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1860,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -3733,7 +3768,7 @@
       ]
     },
     {
-      "price": 2510,
+      "price": 2509,
       "stops": 1,
       "airlines": [
         "Alaska"
@@ -3754,7 +3789,7 @@
       ]
     },
     {
-      "price": 2931,
+      "price": 2930,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -3838,7 +3873,7 @@
       ]
     },
     {
-      "price": 3420,
+      "price": 3419,
       "stops": 1,
       "airlines": [
         "United",

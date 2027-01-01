@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2026-12-31T23:45:45Z",
+  "updatedAt": "2027-01-01T16:49:27Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3776,13 +3776,48 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2027-01-01T16:49:27Z",
+      "price": 3412,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2932
+        },
+        {
+          "name": "Economy",
+          "price": 3412
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3812
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4636
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5036
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
   "lastError": null,
   "alternatives": [
     {
-      "price": 1860,
+      "price": 1862,
       "stops": 1,
       "airlines": [
         "Turkish Airlines"
@@ -3803,7 +3838,7 @@
       ]
     },
     {
-      "price": 2509,
+      "price": 2512,
       "stops": 1,
       "airlines": [
         "Alaska"
@@ -3824,7 +3859,7 @@
       ]
     },
     {
-      "price": 2930,
+      "price": 2933,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -3845,7 +3880,7 @@
       ]
     },
     {
-      "price": 2933,
+      "price": 2935,
       "stops": 1,
       "airlines": [
         "United"
@@ -3866,7 +3901,7 @@
       ]
     },
     {
-      "price": 2939,
+      "price": 2941,
       "stops": 1,
       "airlines": [
         "United"
@@ -3887,7 +3922,7 @@
       ]
     },
     {
-      "price": 2940,
+      "price": 2942,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -3908,7 +3943,7 @@
       ]
     },
     {
-      "price": 3419,
+      "price": 3421,
       "stops": 1,
       "airlines": [
         "United",

@@ -11,7 +11,7 @@
     "currency": "USD",
     "fare": "Economy"
   },
-  "updatedAt": "2027-01-01T16:49:27Z",
+  "updatedAt": "2027-01-02T06:50:50Z",
   "snapshots": [
     {
       "timestamp": "2026-10-31T18:17:21Z",
@@ -3811,6 +3811,41 @@
       "priceLevel": "typical",
       "typicalLow": 1400,
       "typicalHigh": 2400
+    },
+    {
+      "timestamp": "2027-01-02T06:50:50Z",
+      "price": 3412,
+      "fareName": "Economy",
+      "fares": [
+        {
+          "name": "Basic Economy",
+          "price": 2932
+        },
+        {
+          "name": "Economy",
+          "price": 3412
+        },
+        {
+          "name": "Economy Fully Refundable",
+          "price": 3812
+        },
+        {
+          "name": "Economy Plus",
+          "price": 4636
+        },
+        {
+          "name": "Economy Plus Fully Refundable",
+          "price": 5036
+        }
+      ],
+      "match": "exact",
+      "outboundFlight": "UA177",
+      "outboundDeparture": "2027-04-19 17:30",
+      "returnFlight": "UA178",
+      "cheapestRoundTrip": 1862,
+      "priceLevel": "typical",
+      "typicalLow": 1400,
+      "typicalHigh": 2400
     }
   ],
   "googlePriceHistory": [],
@@ -3859,7 +3894,7 @@
       ]
     },
     {
-      "price": 2933,
+      "price": 2932,
       "stops": 1,
       "airlines": [
         "Air Canada"
@@ -3904,27 +3939,6 @@
       "price": 2941,
       "stops": 1,
       "airlines": [
-        "United"
-      ],
-      "flights": [
-        "UA 2381",
-        "UA 40"
-      ],
-      "departure": "2027-04-19 09:40",
-      "arrival": "2027-04-20 07:35",
-      "durationMinutes": 835,
-      "layovers": [
-        {
-          "airport": "EWR",
-          "minutes": 96,
-          "overnight": false
-        }
-      ]
-    },
-    {
-      "price": 2942,
-      "stops": 1,
-      "airlines": [
         "Air Canada"
       ],
       "flights": [
@@ -3938,6 +3952,27 @@
         {
           "airport": "YYZ",
           "minutes": 78,
+          "overnight": false
+        }
+      ]
+    },
+    {
+      "price": 2941,
+      "stops": 1,
+      "airlines": [
+        "United"
+      ],
+      "flights": [
+        "UA 2381",
+        "UA 40"
+      ],
+      "departure": "2027-04-19 09:40",
+      "arrival": "2027-04-20 07:35",
+      "durationMinutes": 835,
+      "layovers": [
+        {
+          "airport": "EWR",
+          "minutes": 96,
           "overnight": false
         }
       ]
